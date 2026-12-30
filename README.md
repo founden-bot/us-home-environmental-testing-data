@@ -14,6 +14,7 @@ Verified US public-program and commercial mail-in laboratory reference data comp
 
 ## Companion Tools & Open Data
 
+- **Interactive Well-Water Testing Planner (winter repair, spring thaw, nitrate, PFAS, home sale, flood):** https://labweave.co/labs/well-water/testing-plan?utm_source=github&utm_medium=dataset&utm_campaign=home-testing-2027
 - **49-State US Certified Well-Water Lab Directory (1,475 labs, 99.66% of US private wells):** https://labweave.co/labs/well-water
 - **Reverse Osmosis (RO) Rejection % Calculator:** https://labweave.co/labs/ro-rejection-calculator
 - **US City Free Tap-Water Lead Testing Directory:** https://labweave.co/labs/tap-water
