@@ -1,0 +1,727 @@
+[
+  {
+    "state": "CO",
+    "place": "Broomfield",
+    "price": 0,
+    "when": "While they last",
+    "how": "Order it online",
+    "phone": "1-720-887-2220",
+    "url": "https://broomfield.org/3971/Radon",
+    "quote": "Get a radon test kit delivered directly to your home - free of charge!"
+  },
+  {
+    "state": "CO",
+    "place": "Denver",
+    "price": 0,
+    "when": "While they last",
+    "how": "Order it online",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Public-Health-Investigations/Healthy-Families-Healthy-Homes/Radon",
+    "quote": "While supplies last, Denver residents can order a free test kit online."
+  },
+  {
+    "state": "CO",
+    "place": "Longmont",
+    "price": 0,
+    "how": "Ask for a free home visit by the city",
+    "url": "https://longmontcolorado.gov/news/free-radon-testing/",
+    "quote": "which includes a free mail-in radon test kit"
+  },
+  {
+    "state": "CO",
+    "place": "Weld County",
+    "price": 0,
+    "who": "One for each household",
+    "when": "While they last",
+    "how": "Order it online",
+    "url": "https://www.weld.gov/go/radon",
+    "quote": "is offering free short-term radon test kits to all Weld County residents"
+  },
+  {
+    "state": "CO",
+    "place": "Fort Collins",
+    "price": 6,
+    "how": "Buy it at the Senior Center",
+    "url": "https://www.fortcollins.gov/radon",
+    "quote": "Short-term kits: $6"
+  },
+  {
+    "state": "GA",
+    "place": "Dawson County",
+    "price": 10,
+    "how": "Order it by mail",
+    "phone": "1-706-265-2442",
+    "url": "https://extension.uga.edu/county-offices/dawson/family-and-consumer-sciences.html",
+    "quote": "Mail order kits sell for $10.00."
+  },
+  {
+    "state": "GA",
+    "place": "Gwinnett County",
+    "price": 10,
+    "how": "Buy it at the extension office",
+    "phone": "1-678-377-4010",
+    "url": "https://extension.uga.edu/county-offices/gwinnett/family-and-consumer-sciences/radon.html",
+    "quote": "Test kits are available at our office for $10, and include the kit, shipping, lab analysis, and results."
+  },
+  {
+    "state": "IL",
+    "place": "Iroquois County",
+    "price": 0,
+    "when": "In January",
+    "how": "Pick it up at the health department",
+    "phone": "1-815-432-2483",
+    "url": "https://iroquoiscountyil.gov/county-news/health-department-press-releases/january-is-national-radon-action-month",
+    "quote": "Free test kits are available at the Iroquois County Public Health Department."
+  },
+  {
+    "state": "IL",
+    "place": "LaSalle County",
+    "price": 0,
+    "how": "Pick it up at 717 E Etna Road, Ottawa",
+    "url": "https://lasallecountyil.gov/433/Radon",
+    "quote": "has free radon test kits available to residents of LaSalle County"
+  },
+  {
+    "state": "IL",
+    "place": "McHenry County",
+    "price": 8,
+    "how": "Buy it at 667 Ware Road, Woodstock",
+    "phone": "1-815-334-4585",
+    "url": "https://www.mchenrycountyil.gov/departments/health-department/environmental-health/public-health-nuisance/radon",
+    "quote": "The cost of the kit is $8 which includes the mailer and postage for processing the radon test."
+  },
+  {
+    "state": "IL",
+    "place": "Lake County",
+    "price": 10,
+    "how": "Buy it at the health department",
+    "phone": "1-847-377-8020",
+    "url": "https://www.lakecountyil.gov/2450/Radon",
+    "quote": "Short-term test kits are available through the Health Department for $10."
+  },
+  {
+    "state": "IN",
+    "place": "Marion County",
+    "price": 0,
+    "how": "Ask online or call",
+    "phone": "1-317-221-2266",
+    "url": "https://marionhealth.org/programs/environmental-health/water-quality-and-hazardous-materials-management/indoor-air-quality-program/",
+    "quote": "Request a FREE radon test here or by calling 317.221.2266."
+  },
+  {
+    "state": "KS",
+    "place": "Ford County",
+    "price": 9,
+    "how": "Buy it at the extension office",
+    "url": "https://ford.ksu.edu/home-family/radon.html",
+    "quote": "These test kits are available at the Ford County Extension Office for a charge of $9."
+  },
+  {
+    "state": "MI",
+    "place": "Alger County",
+    "price": 0,
+    "how": "Call and ask for one",
+    "phone": "1-906-387-2297",
+    "url": "https://www.lmasdhd.org/environmental-health/",
+    "quote": "Free radon test kits and educational materials are available to help residents detect and mitigate radon exposure."
+  },
+  {
+    "state": "MI",
+    "place": "Arenac County",
+    "price": 0,
+    "when": "In January",
+    "how": "Bring something to eat for the food bank",
+    "phone": "1-989-846-6541",
+    "url": "https://www.cmdhd.org/radon",
+    "quote": "Every January, Radon Awareness Month, CMDHD provides radon test kits free of charge with the donation of a nonperishable food item."
+  },
+  {
+    "state": "MI",
+    "place": "Baraga County",
+    "price": 0,
+    "how": "Call the office of your county",
+    "phone": "1-906-524-6142",
+    "url": "https://www.wupdhd.org/indoor-radon-testing-its-easy-its-free/",
+    "quote": "The health department offers free testing kits so you can easily test Radon levels in your home."
+  },
+  {
+    "state": "MI",
+    "place": "Clare County",
+    "price": 0,
+    "when": "In January",
+    "how": "Bring something to eat for the food bank",
+    "phone": "1-989-539-6731",
+    "url": "https://www.cmdhd.org/radon",
+    "quote": "Every January, Radon Awareness Month, CMDHD provides radon test kits free of charge with the donation of a nonperishable food item."
+  },
+  {
+    "state": "MI",
+    "place": "Detroit",
+    "price": 0,
+    "how": "Pick it up at 100 Mack Avenue, 3rd floor",
+    "phone": "1-313-876-4715",
+    "url": "https://detroitmi.gov/departments/detroit-health-department/programs-and-services/environmental-health-and-safety",
+    "quote": "Radon test kits are available at the Detroit Health Department, for FREE.",
+    "big": true
+  },
+  {
+    "state": "MI",
+    "place": "Genesee County",
+    "price": 0,
+    "how": "Pick it up at 324 S. Saginaw St., Flint",
+    "phone": "1-810-257-3603",
+    "url": "https://www.geneseecountymi.gov/departments/health_department/programs/eh/index.php",
+    "quote": "Genesee County residents can pick-up a free radon test kit for their home by visiting the Environmental Health Division."
+  },
+  {
+    "state": "MI",
+    "place": "Gladwin County",
+    "price": 0,
+    "when": "In January",
+    "how": "Bring something to eat for the food bank",
+    "phone": "1-989-426-9431",
+    "url": "https://www.cmdhd.org/radon",
+    "quote": "Every January, Radon Awareness Month, CMDHD provides radon test kits free of charge with the donation of a nonperishable food item."
+  },
+  {
+    "state": "MI",
+    "place": "Gogebic County",
+    "price": 0,
+    "how": "Call the office of your county",
+    "phone": "1-906-667-0263",
+    "url": "https://www.wupdhd.org/indoor-radon-testing-its-easy-its-free/",
+    "quote": "The health department offers free testing kits so you can easily test Radon levels in your home."
+  },
+  {
+    "state": "MI",
+    "place": "Houghton County",
+    "price": 0,
+    "how": "Call the office of your county",
+    "phone": "1-906-482-7382",
+    "url": "https://www.wupdhd.org/indoor-radon-testing-its-easy-its-free/",
+    "quote": "The health department offers free testing kits so you can easily test Radon levels in your home."
+  },
+  {
+    "state": "MI",
+    "place": "Isabella County",
+    "price": 0,
+    "when": "In January",
+    "how": "Bring something to eat for the food bank",
+    "phone": "1-989-773-5921",
+    "url": "https://www.cmdhd.org/radon",
+    "quote": "Every January, Radon Awareness Month, CMDHD provides radon test kits free of charge with the donation of a nonperishable food item."
+  },
+  {
+    "state": "MI",
+    "place": "Kent County",
+    "price": 0,
+    "when": "In January",
+    "how": "Call and ask for one",
+    "phone": "1-616-632-6900",
+    "url": "https://www.kentcountymi.gov/619/Radon",
+    "quote": "We distribute free radon test kits during the month of January in observance of",
+    "big": true
+  },
+  {
+    "state": "MI",
+    "place": "Keweenaw County",
+    "price": 0,
+    "how": "Call the office of your county",
+    "phone": "1-906-482-7382",
+    "url": "https://www.wupdhd.org/indoor-radon-testing-its-easy-its-free/",
+    "quote": "The health department offers free testing kits so you can easily test Radon levels in your home."
+  },
+  {
+    "state": "MI",
+    "place": "Lenawee County",
+    "price": 0,
+    "when": "In January",
+    "how": "Pick it up at the health department, $10 in other months",
+    "phone": "1-517-264-5214",
+    "url": "https://www.lenawee.mi.us/203/Radon-Testing",
+    "quote": "Short term radon test kits are FREE from the Lenawee County Health Department during the month of January."
+  },
+  {
+    "state": "MI",
+    "place": "Luce County",
+    "price": 0,
+    "how": "Call and ask for one",
+    "phone": "1-906-293-1303",
+    "url": "https://www.lmasdhd.org/environmental-health/",
+    "quote": "Free radon test kits and educational materials are available to help residents detect and mitigate radon exposure."
+  },
+  {
+    "state": "MI",
+    "place": "Mackinac County",
+    "price": 0,
+    "how": "Call and ask for one",
+    "phone": "1-906-643-1100",
+    "url": "https://www.lmasdhd.org/environmental-health/",
+    "quote": "Free radon test kits and educational materials are available to help residents detect and mitigate radon exposure."
+  },
+  {
+    "state": "MI",
+    "place": "Macomb County",
+    "price": 0,
+    "when": "While they last",
+    "how": "Call and ask for one",
+    "phone": "1-586-469-5236",
+    "url": "https://www.macombgov.org/departments/health-department/environmental-health-services/environmental-management-3",
+    "quote": "Test kits are also available, free of charge, to all Macomb County residents (while supplies last).",
+    "big": true
+  },
+  {
+    "state": "MI",
+    "place": "Marquette County",
+    "price": 0,
+    "how": "Call and ask for one",
+    "phone": "1-906-475-4195",
+    "url": "https://www.co.marquette.mi.us/new_departments/health_department/environmental_health/radon.php",
+    "quote": "The Marquette County Health Department provides Short Term activated radon test kits to test your home free of charge."
+  },
+  {
+    "state": "MI",
+    "place": "Muskegon County",
+    "price": 0,
+    "when": "While they last",
+    "how": "Call to see if there are any left",
+    "phone": "1-231-724-6208",
+    "url": "https://co.muskegon.mi.us/1072/Radon-Testing-Kits",
+    "quote": "The Environmental Health program provides a limited supply of radon testing kits at no charge."
+  },
+  {
+    "state": "MI",
+    "place": "Oakland County",
+    "price": 0,
+    "how": "Pick it up at a health center",
+    "phone": "1-248-858-1280",
+    "url": "https://www.oaklandcountymi.gov/community/health/health-a-z/information-a-z/radon",
+    "quote": "Radon test kits are free for Oakland County residents at the following locations:",
+    "big": true
+  },
+  {
+    "state": "MI",
+    "place": "Ontonagon County",
+    "price": 0,
+    "how": "Call the office of your county",
+    "phone": "1-906-884-4485",
+    "url": "https://www.wupdhd.org/indoor-radon-testing-its-easy-its-free/",
+    "quote": "The health department offers free testing kits so you can easily test Radon levels in your home."
+  },
+  {
+    "state": "MI",
+    "place": "Osceola County",
+    "price": 0,
+    "when": "In January",
+    "how": "Bring something to eat for the food bank",
+    "phone": "1-231-832-5532",
+    "url": "https://www.cmdhd.org/radon",
+    "quote": "Every January, Radon Awareness Month, CMDHD provides radon test kits free of charge with the donation of a nonperishable food item."
+  },
+  {
+    "state": "MI",
+    "place": "Roscommon County",
+    "price": 0,
+    "when": "In January",
+    "how": "Bring something to eat for the food bank",
+    "phone": "1-989-366-9166",
+    "url": "https://www.cmdhd.org/radon",
+    "quote": "Every January, Radon Awareness Month, CMDHD provides radon test kits free of charge with the donation of a nonperishable food item."
+  },
+  {
+    "state": "MI",
+    "place": "Schoolcraft County",
+    "price": 0,
+    "how": "Call and ask for one",
+    "phone": "1-906-341-6951",
+    "url": "https://www.lmasdhd.org/environmental-health/",
+    "quote": "Free radon test kits and educational materials are available to help residents detect and mitigate radon exposure."
+  },
+  {
+    "state": "MI",
+    "place": "Wayne County",
+    "price": 0,
+    "who": "One for each household",
+    "how": "Pick it up at the health department",
+    "phone": "1-734-727-7400",
+    "url": "https://www.waynecountymi.gov/Government/Departments/Health-Human-Veterans-Services/Public-Health/Environmental-Health/Environmental-Safety/Radon-Mercury-Mold",
+    "quote": "at no charge to Wayne County residents",
+    "big": true
+  },
+  {
+    "state": "MI",
+    "place": "Delta County",
+    "price": 10,
+    "how": "Buy it at the health department",
+    "phone": "1-906-786-4111",
+    "url": "https://phdm.org/departments/environmental_health/radon_testing_outreach.php",
+    "quote": "provides radon test kits for a cost of $10"
+  },
+  {
+    "state": "MI",
+    "place": "Dickinson County",
+    "price": 10,
+    "how": "Half of that in January",
+    "phone": "1-906-774-1868",
+    "url": "https://didhd.org/radon",
+    "quote": "has short term charcoal kits available for purchase for just $10.00"
+  },
+  {
+    "state": "MI",
+    "place": "Iron County",
+    "price": 10,
+    "how": "Half of that in January",
+    "phone": "1-906-265-9913",
+    "url": "https://didhd.org/radon",
+    "quote": "has short term charcoal kits available for purchase for just $10.00"
+  },
+  {
+    "state": "MI",
+    "place": "Menominee County",
+    "price": 10,
+    "how": "Buy it at the health department",
+    "phone": "1-906-863-4451",
+    "url": "https://phdm.org/departments/environmental_health/radon_testing_outreach.php",
+    "quote": "provides radon test kits for a cost of $10"
+  },
+  {
+    "state": "MI",
+    "place": "Saginaw County",
+    "price": 10,
+    "how": "Buy it at the health center",
+    "phone": "1-989-758-3686",
+    "url": "https://www.saginawpublichealth.org/programs-services/environmental-health/radon/",
+    "quote": "Test kits are $10.00."
+  },
+  {
+    "state": "MI",
+    "place": "Ypsilanti",
+    "price": 10,
+    "how": "Buy it at the city clerk's office",
+    "phone": "1-734-483-1100",
+    "url": "https://www.washtenaw.org/radon",
+    "quote": "Test kits are $10."
+  },
+  {
+    "state": "MN",
+    "place": "Clearwater County",
+    "price": 0,
+    "how": "Pick it up at the nursing service in Bagley",
+    "phone": "1-218-694-6581",
+    "url": "https://www.clearwatercountymn.gov/?SEC=%7B981416CA-B22C-480A-87A4-51759D594415%7D&Type=B_LIST",
+    "quote": "Radon test kits are available free of charge from Clearwater Country Nursing Service in Bagley."
+  },
+  {
+    "state": "MN",
+    "place": "Freeborn County",
+    "price": 0,
+    "how": "Pick it up at the health department",
+    "phone": "1-507-377-5100",
+    "url": "https://www.freeborncountymn.gov/150/Healthy-Homes",
+    "quote": "Test kits are available at no charge for Freeborn County residents at Freeborn County Public Health."
+  },
+  {
+    "state": "MN",
+    "place": "Minneapolis",
+    "price": 0,
+    "when": "While they last",
+    "how": "Sign up online",
+    "phone": "1-612-673-3000",
+    "url": "https://www.minneapolismn.gov/resident-services/property-housing/housing/healthy-homes/radon/free-test-kit/",
+    "quote": "Sign up to receive a free radon test kit while supplies last.",
+    "big": true
+  },
+  {
+    "state": "MN",
+    "place": "Otter Tail County",
+    "price": 0,
+    "how": "Pick it up in Fergus Falls or New York Mills",
+    "phone": "1-218-998-8000",
+    "url": "https://ottertailcounty.gov/toolkit/radon/",
+    "quote": "Otter Tail County Public Health offers free radon test kits"
+  },
+  {
+    "state": "MN",
+    "place": "Ramsey County",
+    "price": 2,
+    "how": "Order it by mail",
+    "phone": "1-651-266-1199",
+    "url": "https://www.ramseycountymn.gov/residents/health-medical/healthy-homes/radon",
+    "quote": "Cost: $2."
+  },
+  {
+    "state": "MN",
+    "place": "Anoka County",
+    "price": 10,
+    "how": "Order it online or by mail",
+    "phone": "1-763-324-4000",
+    "url": "https://www.anokacountymn.gov/2022/Radon-Testing",
+    "quote": "Radon test kits are $10 per test kit which includes lab processing."
+  },
+  {
+    "state": "MN",
+    "place": "Dakota County",
+    "price": 10,
+    "how": "Buy it at the office",
+    "phone": "1-952-891-7500",
+    "url": "https://dakotacountymn.gov/residents/health-medical/radon",
+    "quote": "Dakota County offers radon test kits to county residents for $10 each."
+  },
+  {
+    "state": "NE",
+    "place": "Banner County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Box Butte County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Cass County",
+    "price": 0,
+    "when": "While they last",
+    "how": "Pick it up at the health department",
+    "phone": "1-402-339-4334",
+    "url": "https://schd.ne.gov/radon",
+    "quote": "Sarpy/Cass Health Department is pleased to offer short-term radon test kits at no cost to Sarpy and Cass County residents."
+  },
+  {
+    "state": "NE",
+    "place": "Cedar County",
+    "price": 0,
+    "how": "Pick it up at the local office",
+    "url": "https://nnphd.ne.gov/programs-services/radon-kits/",
+    "quote": "Radon test kits are available for free at our main office and the locations below."
+  },
+  {
+    "state": "NE",
+    "place": "Cheyenne County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Dawes County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Deuel County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Dixon County",
+    "price": 0,
+    "how": "Pick it up at the local office",
+    "url": "https://nnphd.ne.gov/programs-services/radon-kits/",
+    "quote": "Radon test kits are available for free at our main office and the locations below."
+  },
+  {
+    "state": "NE",
+    "place": "Garden County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Grant County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Kimball County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Morrill County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Sarpy County",
+    "price": 0,
+    "when": "While they last",
+    "how": "Pick it up at the health department",
+    "phone": "1-402-339-4334",
+    "url": "https://schd.ne.gov/radon",
+    "quote": "Sarpy/Cass Health Department is pleased to offer short-term radon test kits at no cost to Sarpy and Cass County residents.",
+    "big": true
+  },
+  {
+    "state": "NE",
+    "place": "Scotts Bluff County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district.",
+    "big": true
+  },
+  {
+    "state": "NE",
+    "place": "Sheridan County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Sioux County",
+    "price": 0,
+    "how": "Ask online or call, and it comes by mail",
+    "phone": "1-308-487-3600",
+    "url": "https://www.pphd.ne.gov/Pages/radon.htm",
+    "quote": "PPHD provides free radon test kits for homes in our district."
+  },
+  {
+    "state": "NE",
+    "place": "Thurston County",
+    "price": 0,
+    "how": "Pick it up at the local office",
+    "url": "https://nnphd.ne.gov/programs-services/radon-kits/",
+    "quote": "Radon test kits are available for free at our main office and the locations below."
+  },
+  {
+    "state": "NE",
+    "place": "Wayne County",
+    "price": 0,
+    "how": "Pick it up at the local office",
+    "url": "https://nnphd.ne.gov/programs-services/radon-kits/",
+    "quote": "Radon test kits are available for free at our main office and the locations below."
+  },
+  {
+    "state": "NY",
+    "place": "Chautauqua County",
+    "price": 0,
+    "when": "While they last",
+    "how": "Call and ask for one",
+    "phone": "1-716-753-4481",
+    "url": "https://chautauquacountyny.gov/public-health/news/test-your-home-radon-avoid-lung-cancer-risk",
+    "quote": "The Chautauqua County Health Department has a limited amount of FREE radon test kits available to Chautauqua County residents."
+  },
+  {
+    "state": "UT",
+    "place": "Tooele County",
+    "price": 5,
+    "how": "Buy it at the health department",
+    "url": "https://tooelehealth.org/radon-awareness",
+    "quote": "The health department sells radon test kits for $5."
+  },
+  {
+    "state": "WI",
+    "place": "Dodge County",
+    "price": 0,
+    "how": "Pick it up at 199 County Road DF, Juneau",
+    "phone": "1-920-386-3670",
+    "url": "https://www.watertownwi.gov/o/cow/page/radon",
+    "quote": "FREE RADON TEST KITS AVAILABLE"
+  },
+  {
+    "state": "WI",
+    "place": "Jefferson County",
+    "price": 0,
+    "how": "Pick it up at 1541 Annex Road, Jefferson",
+    "phone": "1-920-674-7275",
+    "url": "https://www.watertownwi.gov/o/cow/page/radon",
+    "quote": "FREE RADON TEST KITS AVAILABLE"
+  },
+  {
+    "state": "WI",
+    "place": "Watertown",
+    "price": 0,
+    "how": "Pick it up at 515 South First Street",
+    "phone": "1-920-262-8090",
+    "url": "https://www.watertownwi.gov/o/cow/page/radon",
+    "quote": "FREE RADON TEST KITS AVAILABLE"
+  },
+  {
+    "state": "WI",
+    "place": "Ozaukee County",
+    "price": 7,
+    "how": "Buy it at the health department",
+    "url": "https://www.washozwi.gov/Environmental-Health",
+    "quote": "Radon test kits are available for pick up. Please visit an office for a kit. Short Term \u2013 $7"
+  },
+  {
+    "state": "WI",
+    "place": "Washington County",
+    "price": 7,
+    "how": "Buy it at the health department",
+    "url": "https://www.washozwi.gov/Environmental-Health",
+    "quote": "Radon test kits are available for pick up. Please visit an office for a kit. Short Term \u2013 $7"
+  },
+  {
+    "state": "WI",
+    "place": "Manitowoc County",
+    "price": 8,
+    "how": "Buy it at the health department",
+    "phone": "1-920-683-4155",
+    "url": "https://manitowoccountywi.gov/departments/health-department/radon/",
+    "quote": "Short term kit price is $8.00 each"
+  },
+  {
+    "state": "WI",
+    "place": "Marathon County",
+    "price": 9,
+    "how": "Order it online",
+    "url": "https://www.marathoncounty.gov/services/public-health-human-services/environmental-health/human-health-hazards",
+    "quote": "Cost $9 each"
+  },
+  {
+    "state": "WI",
+    "place": "Dane County",
+    "price": 10,
+    "how": "Buy it at an office in Madison",
+    "phone": "1-608-243-0392",
+    "url": "https://publichealthmdc.com/home-environment/home-hazards#Radon",
+    "quote": "Buy a test kit at one of our offices for $10."
+  },
+  {
+    "state": "WI",
+    "place": "Sauk County",
+    "price": 10,
+    "how": "Cash or check",
+    "phone": "1-608-355-4317",
+    "url": "https://www.co.sauk.wi.us/environmental-health/radon",
+    "quote": "You can purchase a radon kit from us for only $10.00."
+  }
+]
