@@ -1,0 +1,330 @@
+{
+  "states": [
+    {
+      "state": "Alabama",
+      "price_label": "$10",
+      "min_price_usd": 10,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://www.aces.edu/blog/topics/agronomic-crops/routine-soil-analysis/",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Arkansas",
+      "price_label": "Free",
+      "min_price_usd": 0,
+      "lead_included": false,
+      "notes": "$10 from another state",
+      "source_url": "https://www.uaex.uada.edu/environment-nature/soil/soil-test.aspx",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Colorado",
+      "price_label": "$40",
+      "min_price_usd": 40,
+      "lead_included": false,
+      "notes": "Nitrogen and salt are in it",
+      "source_url": "https://agsci.colostate.edu/soiltestinglab/price-list/",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Connecticut",
+      "price_label": "$18",
+      "min_price_usd": 18,
+      "lead_included": true,
+      "notes": "Lead is in it",
+      "source_url": "https://plantsoilcenter.cahnr.uconn.edu/tests-pricing/soil-nutrient/",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Delaware",
+      "price_label": "$17",
+      "min_price_usd": 17,
+      "lead_included": true,
+      "notes": "Lead is in it",
+      "source_url": "https://www.udel.edu/content/dam/udelImages/canr/pdfs/extension/environmental-stewardship/fee-schedule-soil-lab.pdf.pdf",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Florida",
+      "price_label": "$10",
+      "min_price_usd": 10,
+      "lead_included": false,
+      "notes": "$3 for the acidity only",
+      "source_url": "https://soilslab.ifas.ufl.edu/media/soilslabifasufledu/docs/LandscapeAndVegetableGardenSubmissionForm.pdf",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Georgia",
+      "price_label": "$9",
+      "min_price_usd": 9,
+      "lead_included": false,
+      "notes": "In Fayette County, postage in it. Other counties: about $10",
+      "source_url": "https://extension.uga.edu/county-offices/fayette/agriculture-and-natural-resources/soil-testing.html",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Hawaii",
+      "price_label": "$26",
+      "min_price_usd": 26,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://cms.ctahr.hawaii.edu/adsc/Services/Soil-Nutrient-Testing-Analysis",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Idaho",
+      "price_label": "$35",
+      "min_price_usd": 35,
+      "lead_included": false,
+      "notes": "Nitrogen is in it",
+      "source_url": "https://uidaho.edu/extension/county/latah/horticulture",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Kansas",
+      "price_label": "$14",
+      "min_price_usd": 14,
+      "lead_included": false,
+      "notes": "In Shawnee County. Free in two others, below",
+      "source_url": "https://shawnee.ksu.edu/lawn-garden/soil-testing.html",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Kentucky",
+      "price_label": "$8",
+      "min_price_usd": 8,
+      "lead_included": false,
+      "notes": "Lead for $8 more",
+      "source_url": "https://www.rs.uky.edu/soil/forms/pricelist.pdf",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Maine",
+      "price_label": "$20",
+      "min_price_usd": 20,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://extension.umaine.edu/somerset/?p=5078",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Massachusetts",
+      "price_label": "$20",
+      "min_price_usd": 20,
+      "lead_included": true,
+      "notes": "Lead is in it",
+      "source_url": "https://www.umass.edu/agriculture-food-environment/services/soil-plant-nutrient-testing-laboratory/lab-services-fees",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Michigan",
+      "price_label": "$26",
+      "min_price_usd": 26,
+      "lead_included": false,
+      "notes": "A kit by mail",
+      "source_url": "https://www.canr.msu.edu/soil_test/get-started",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Minnesota",
+      "price_label": "$22",
+      "min_price_usd": 22,
+      "lead_included": false,
+      "notes": "Lead for $23 more",
+      "source_url": "https://soiltest.cfans.umn.edu/testing-services/lawn-garden",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Missouri",
+      "price_label": "$15",
+      "min_price_usd": 15,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://extension.missouri.edu/programs/soil-and-plant-testing-laboratory/spl-submit-samples/spl-tests-fees",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "New Hampshire",
+      "price_label": "$25",
+      "min_price_usd": 25,
+      "lead_included": true,
+      "notes": "Lead is in it",
+      "source_url": "https://extension.unh.edu/resource/pricing-list-all-soil-test-options",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "New Jersey",
+      "price_label": "$20",
+      "min_price_usd": 20,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://njaes.rutgers.edu/soil-testing-lab/services-fees",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "New York",
+      "price_label": "$12",
+      "min_price_usd": 12,
+      "lead_included": false,
+      "notes": "In Franklin County. Rensselaer asks $30",
+      "source_url": "https://franklin.cce.cornell.edu/gardening/soil-samples",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "North Carolina",
+      "price_label": "Free or $5",
+      "min_price_usd": 0,
+      "lead_included": false,
+      "notes": "$5 from December to March",
+      "source_url": "https://www.ncagr.gov/divisions/agronomic-services/soil-testing/commercial-growers/tests-and-fees",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "North Dakota",
+      "price_label": "$25",
+      "min_price_usd": 25,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://www.ag.ndsu.edu:8000/agriculture/sites/default/files/2024-02/Lawn%20and%20Garden%20Solutions.pdf",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Oklahoma",
+      "price_label": "$15",
+      "min_price_usd": 15,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://extension.okstate.edu/programs/soil-testing/laboratory-services-and-price-list",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Oregon",
+      "price_label": "$66",
+      "min_price_usd": 66,
+      "lead_included": false,
+      "notes": "Plus $20.50 an order",
+      "source_url": "https://cropandsoil.oregonstate.edu/sites/agscid7/files/crop-soil/assets/fy25_fee_book.pdf",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Pennsylvania",
+      "price_label": "$10",
+      "min_price_usd": 10,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://agsci.psu.edu/aasl/soil-testing/soil-fertility-testing",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "South Carolina",
+      "price_label": "$6",
+      "min_price_usd": 6,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://www.clemson.edu/public/regulatory/ag-srvc-lab/soil-testing/soil-lab-methods/index.html",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Tennessee",
+      "price_label": "$15",
+      "min_price_usd": 15,
+      "lead_included": false,
+      "notes": "$12 each from 40 samples",
+      "source_url": "https://soillab.tennessee.edu/brochure-and-fees/",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Texas",
+      "price_label": "$12",
+      "min_price_usd": 12,
+      "lead_included": false,
+      "notes": "Until the end of 2026",
+      "source_url": "https://soiltesting.tamu.edu/files/soilwebform.pdf",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Utah",
+      "price_label": "$25",
+      "min_price_usd": 25,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://www.usu.edu/analytical-laboratories/tests/home-soil-testing",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Vermont",
+      "price_label": "$17",
+      "min_price_usd": 17,
+      "lead_included": false,
+      "notes": "",
+      "source_url": "https://www.uvm.edu/extension/agricultural-and-environmental-testing-lab",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Virginia",
+      "price_label": "$10",
+      "min_price_usd": 10,
+      "lead_included": false,
+      "notes": "$16 from another state",
+      "source_url": "https://soiltest.vt.edu/fees-and-forms.html",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "West Virginia",
+      "price_label": "Free",
+      "min_price_usd": 0,
+      "lead_included": false,
+      "notes": "$10 from another state",
+      "source_url": "https://soiltesting.wvu.edu/faq",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "state": "Wisconsin",
+      "price_label": "$30",
+      "min_price_usd": 30,
+      "lead_included": false,
+      "notes": "$11 for a farm field",
+      "source_url": "https://uwlab.soils.wisc.edu/fees/",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    }
+  ],
+  "free_counties": [
+    {
+      "jurisdiction": "King County, Washington",
+      "offer": "Five tests for each resident",
+      "source_url": "https://kingcd.org/soil-testing/",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "jurisdiction": "Johnson County, Kansas",
+      "offer": "One a year for each home",
+      "source_url": "https://www.johnson.k-state.edu/lawn-garden/soil-testing/free-soil-test.html",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "jurisdiction": "Kansas City, Kansas",
+      "offer": "One a year for each home, while the money lasts",
+      "source_url": "https://www.wycokck.org/Departments/Public-Works/Stormwater-Runoff-Management/Stormwater-Quality-Programs",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "jurisdiction": "Henrico County, Virginia",
+      "offer": "One voucher for each address. You pay the postage",
+      "source_url": "https://henrico.gov/services/soil-test-program",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "jurisdiction": "Valencia County, New Mexico",
+      "offer": "Two a year, for homes in its conservation district",
+      "source_url": "https://valenciaswcd-nm.gov/assistance-programs/soils-testing-program/",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    },
+    {
+      "jurisdiction": "Yavapai County, Arizona",
+      "offer": "Acidity and salt only",
+      "source_url": "https://extension.arizona.edu/sites/default/files/2026-02/SoilTestRequest2-3-2026.pdf",
+      "labweave_page": "https://labweave.co/blog/soil-test-cost"
+    }
+  ]
+}
