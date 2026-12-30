@@ -1,0 +1,33 @@
+state,price_label,min_price_usd,lead_included,notes,source_url,labweave_page
+Alabama,$10,10,False,,https://www.aces.edu/blog/topics/agronomic-crops/routine-soil-analysis/,https://labweave.co/blog/soil-test-cost
+Arkansas,Free,0,False,$10 from another state,https://www.uaex.uada.edu/environment-nature/soil/soil-test.aspx,https://labweave.co/blog/soil-test-cost
+Colorado,$40,40,False,Nitrogen and salt are in it,https://agsci.colostate.edu/soiltestinglab/price-list/,https://labweave.co/blog/soil-test-cost
+Connecticut,$18,18,True,Lead is in it,https://plantsoilcenter.cahnr.uconn.edu/tests-pricing/soil-nutrient/,https://labweave.co/blog/soil-test-cost
+Delaware,$17,17,True,Lead is in it,https://www.udel.edu/content/dam/udelImages/canr/pdfs/extension/environmental-stewardship/fee-schedule-soil-lab.pdf.pdf,https://labweave.co/blog/soil-test-cost
+Florida,$10,10,False,$3 for the acidity only,https://soilslab.ifas.ufl.edu/media/soilslabifasufledu/docs/LandscapeAndVegetableGardenSubmissionForm.pdf,https://labweave.co/blog/soil-test-cost
+Georgia,$9,9,False,"In Fayette County, postage in it. Other counties: about $10",https://extension.uga.edu/county-offices/fayette/agriculture-and-natural-resources/soil-testing.html,https://labweave.co/blog/soil-test-cost
+Hawaii,$26,26,False,,https://cms.ctahr.hawaii.edu/adsc/Services/Soil-Nutrient-Testing-Analysis,https://labweave.co/blog/soil-test-cost
+Idaho,$35,35,False,Nitrogen is in it,https://uidaho.edu/extension/county/latah/horticulture,https://labweave.co/blog/soil-test-cost
+Kansas,$14,14,False,"In Shawnee County. Free in two others, below",https://shawnee.ksu.edu/lawn-garden/soil-testing.html,https://labweave.co/blog/soil-test-cost
+Kentucky,$8,8,False,Lead for $8 more,https://www.rs.uky.edu/soil/forms/pricelist.pdf,https://labweave.co/blog/soil-test-cost
+Maine,$20,20,False,,https://extension.umaine.edu/somerset/?p=5078,https://labweave.co/blog/soil-test-cost
+Massachusetts,$20,20,True,Lead is in it,https://www.umass.edu/agriculture-food-environment/services/soil-plant-nutrient-testing-laboratory/lab-services-fees,https://labweave.co/blog/soil-test-cost
+Michigan,$26,26,False,A kit by mail,https://www.canr.msu.edu/soil_test/get-started,https://labweave.co/blog/soil-test-cost
+Minnesota,$22,22,False,Lead for $23 more,https://soiltest.cfans.umn.edu/testing-services/lawn-garden,https://labweave.co/blog/soil-test-cost
+Missouri,$15,15,False,,https://extension.missouri.edu/programs/soil-and-plant-testing-laboratory/spl-submit-samples/spl-tests-fees,https://labweave.co/blog/soil-test-cost
+New Hampshire,$25,25,True,Lead is in it,https://extension.unh.edu/resource/pricing-list-all-soil-test-options,https://labweave.co/blog/soil-test-cost
+New Jersey,$20,20,False,,https://njaes.rutgers.edu/soil-testing-lab/services-fees,https://labweave.co/blog/soil-test-cost
+New York,$12,12,False,In Franklin County. Rensselaer asks $30,https://franklin.cce.cornell.edu/gardening/soil-samples,https://labweave.co/blog/soil-test-cost
+North Carolina,Free or $5,0,False,$5 from December to March,https://www.ncagr.gov/divisions/agronomic-services/soil-testing/commercial-growers/tests-and-fees,https://labweave.co/blog/soil-test-cost
+North Dakota,$25,25,False,,https://www.ag.ndsu.edu:8000/agriculture/sites/default/files/2024-02/Lawn%20and%20Garden%20Solutions.pdf,https://labweave.co/blog/soil-test-cost
+Oklahoma,$15,15,False,,https://extension.okstate.edu/programs/soil-testing/laboratory-services-and-price-list,https://labweave.co/blog/soil-test-cost
+Oregon,$66,66,False,Plus $20.50 an order,https://cropandsoil.oregonstate.edu/sites/agscid7/files/crop-soil/assets/fy25_fee_book.pdf,https://labweave.co/blog/soil-test-cost
+Pennsylvania,$10,10,False,,https://agsci.psu.edu/aasl/soil-testing/soil-fertility-testing,https://labweave.co/blog/soil-test-cost
+South Carolina,$6,6,False,,https://www.clemson.edu/public/regulatory/ag-srvc-lab/soil-testing/soil-lab-methods/index.html,https://labweave.co/blog/soil-test-cost
+Tennessee,$15,15,False,$12 each from 40 samples,https://soillab.tennessee.edu/brochure-and-fees/,https://labweave.co/blog/soil-test-cost
+Texas,$12,12,False,Until the end of 2026,https://soiltesting.tamu.edu/files/soilwebform.pdf,https://labweave.co/blog/soil-test-cost
+Utah,$25,25,False,,https://www.usu.edu/analytical-laboratories/tests/home-soil-testing,https://labweave.co/blog/soil-test-cost
+Vermont,$17,17,False,,https://www.uvm.edu/extension/agricultural-and-environmental-testing-lab,https://labweave.co/blog/soil-test-cost
+Virginia,$10,10,False,$16 from another state,https://soiltest.vt.edu/fees-and-forms.html,https://labweave.co/blog/soil-test-cost
+West Virginia,Free,0,False,$10 from another state,https://soiltesting.wvu.edu/faq,https://labweave.co/blog/soil-test-cost
+Wisconsin,$30,30,False,$11 for a farm field,https://uwlab.soils.wisc.edu/fees/,https://labweave.co/blog/soil-test-cost
