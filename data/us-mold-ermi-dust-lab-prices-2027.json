@@ -1,0 +1,74 @@
+[
+  {
+    "test_name": "HERTSMI-2 (5 water-damage molds DNA)",
+    "provider": "EnviroBiomics",
+    "swiffer_usd": 130,
+    "vacuum_usd": 145,
+    "turnaround_days": "5 business days",
+    "labweave_page": "https://labweave.co/labs/testing/ermi-calculator"
+  },
+  {
+    "test_name": "Black Water Sewage Bacteria Swab DNA",
+    "provider": "EnviroBiomics",
+    "swiffer_usd": 130,
+    "vacuum_usd": "",
+    "turnaround_days": "5 business days (same-day $262)",
+    "labweave_page": "https://labweave.co/blog/sewage-backup-water-damage-testing-cost"
+  },
+  {
+    "test_name": "Endotoxin (LAL) Settled Dust",
+    "provider": "EnviroBiomics",
+    "swiffer_usd": 145,
+    "vacuum_usd": 160,
+    "turnaround_days": "5 business days",
+    "labweave_page": "https://labweave.co/blog/sewage-backup-water-damage-testing-cost"
+  },
+  {
+    "test_name": "ERMI (36-mold EPA MSQPCR Dust DNA)",
+    "provider": "EnviroBiomics",
+    "swiffer_usd": 240,
+    "vacuum_usd": 255,
+    "turnaround_days": "5 business days (same-day $420-$435)",
+    "labweave_page": "https://labweave.co/blog/ermi-test-cost"
+  },
+  {
+    "test_name": "Actino Dust (Actinomycetes NGS)",
+    "provider": "EnviroBiomics",
+    "swiffer_usd": 245,
+    "vacuum_usd": 260,
+    "turnaround_days": "5 business days",
+    "labweave_page": "https://labweave.co/blog/actinomycetes-dust-test-cost"
+  },
+  {
+    "test_name": "MycoTox (Settled-Dust Environmental Mycotoxins)",
+    "provider": "EnviroBiomics",
+    "swiffer_usd": 250,
+    "vacuum_usd": 265,
+    "turnaround_days": "5 to 15 business days",
+    "labweave_page": "https://labweave.co/blog/mycotoxin-dust-test-cost"
+  },
+  {
+    "test_name": "ERMI + Endotoxin (LAL) Bundle",
+    "provider": "EnviroBiomics",
+    "swiffer_usd": 385,
+    "vacuum_usd": 400,
+    "turnaround_days": "5 business days",
+    "labweave_page": "https://labweave.co/blog/ermi-test-cost"
+  },
+  {
+    "test_name": "ERMI MycoTox 50 Combined Bundle",
+    "provider": "EnviroBiomics",
+    "swiffer_usd": 390,
+    "vacuum_usd": 405,
+    "turnaround_days": "5 business days",
+    "labweave_page": "https://labweave.co/blog/mycotoxin-dust-test-cost"
+  },
+  {
+    "test_name": "Actino + Endotoxin + ERMI 3-in-1 Bundle",
+    "provider": "EnviroBiomics",
+    "swiffer_usd": 630,
+    "vacuum_usd": 675,
+    "turnaround_days": "5 business days",
+    "labweave_page": "https://labweave.co/blog/actinomycetes-dust-test-cost"
+  }
+]
